@@ -5,6 +5,8 @@ Python · TF-IDF · NumPy · Gemini API · pypdf · Tesseract OCR · Pydantic ·
 
 A local-first document question-answering assistant upgraded from the original PDF chat project. Index multiple PDFs, retrieve relevant passages, inspect page-level source citations, and create an extractive summary. The original three-page fictional HR policy PDF is included unchanged.
 
+[![PDF RAG checks](https://github.com/FasalRahman46/Ai-Pdf-Chat-Assistant/actions/workflows/tests.yml/badge.svg)](https://github.com/FasalRahman46/Ai-Pdf-Chat-Assistant/actions/workflows/tests.yml)
+
 ## How it works
 
 ```text
@@ -60,7 +62,7 @@ Gemini receives document text chunks for embeddings and selected excerpts/questi
 .\.venv\Scripts\python.exe evaluate.py
 ```
 
-Verified locally: **33 automated tests passed**, including real OCR of a synthetic image-only PDF, PDF restrictions, document deduplication, invalid embedding checks, retrieval, mocked Gemini calls, consent, and citation rejection. **6/6 retrieval smoke-evaluation cases passed** (five expected passages plus one unsupported question) on the supplied fictional HR PDF. See `outputs/evaluation.json` for exact queries and source excerpts. This tiny dataset does not establish general retrieval accuracy or an absence of hallucinations. The GitHub Actions workflow installs Tesseract, runs the test suite and evaluation, and executes an offline CLI demonstration. GitHub Actions itself is pending repository publication.
+Verified locally: **33 automated tests passed**, including real OCR of a synthetic image-only PDF, PDF restrictions, document deduplication, invalid embedding checks, retrieval, mocked Gemini calls, consent, and citation rejection. **6/6 retrieval smoke-evaluation cases passed** (five expected passages plus one unsupported question) on the supplied fictional HR PDF. See `outputs/evaluation.json` for exact queries and source excerpts. This tiny dataset does not establish general retrieval accuracy or an absence of hallucinations. The GitHub Actions workflow installs Tesseract, runs the test suite and evaluation, and executes an offline CLI demonstration. On December 14, 2026, [GitHub Actions](https://github.com/FasalRahman46/Ai-Pdf-Chat-Assistant/actions/runs/49256516791) independently passed all 33 tests, all six smoke-evaluation cases and the offline CLI demonstration.
 
 ## Project structure
 
