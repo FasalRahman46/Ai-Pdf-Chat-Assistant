@@ -1,0 +1,132 @@
+{
+  "evaluated": 6,
+  "passed": 6,
+  "results": [
+    {
+      "question": "How many days of annual leave do employees receive?",
+      "expected_phrase": "30 calendar days",
+      "expected_page": 2,
+      "passed": true,
+      "sources": [
+        {
+          "label": "sample_hr_policy.pdf [c41d693e], page 2",
+          "score": 0.494,
+          "text": "Full-time employees receive 30 calendar days of paid annual leave per year after completing one year of service.",
+          "ocr": false
+        },
+        {
+          "label": "sample_hr_policy.pdf [c41d693e], page 2",
+          "score": 0.494,
+          "text": "Employees with between six months and one year of service receive 2 days per month.",
+          "ocr": false
+        },
+        {
+          "label": "sample_hr_policy.pdf [c41d693e], page 2",
+          "score": 0.494,
+          "text": "Employees may take up to 90 days of sick leave per year: the first 15 days with full pay, the next 30 days with half pay, and the remaining days unpaid.",
+          "ocr": false
+        }
+      ]
+    },
+    {
+      "question": "What is the probation period for new employees?",
+      "expected_phrase": "six-month probation",
+      "expected_page": 1,
+      "passed": true,
+      "sources": [
+        {
+          "label": "sample_hr_policy.pdf [c41d693e], page 1",
+          "score": 0.246,
+          "text": "All new employees complete a six-month probation period.",
+          "ocr": false
+        },
+        {
+          "label": "sample_hr_policy.pdf [c41d693e], page 1",
+          "score": 0.246,
+          "text": "Notice period during probation is 14 days.",
+          "ocr": false
+        },
+        {
+          "label": "sample_hr_policy.pdf [c41d693e], page 3",
+          "score": 0.103,
+          "text": "Remote work is not available during the probation period.",
+          "ocr": false
+        }
+      ]
+    },
+    {
+      "question": "How many days can employees work from home per week?",
+      "expected_phrase": "two days per week",
+      "expected_page": 3,
+      "passed": true,
+      "sources": [
+        {
+          "label": "sample_hr_policy.pdf [c41d693e], page 3",
+          "score": 0.39,
+          "text": "Employees may work from home up to two days per week with manager approval.",
+          "ocr": false
+        },
+        {
+          "label": "sample_hr_policy.pdf [c41d693e], page 2",
+          "score": 0.107,
+          "text": "Full-time employees receive 30 calendar days of paid annual leave per year after completing one year of service.",
+          "ocr": false
+        },
+        {
+          "label": "sample_hr_policy.pdf [c41d693e], page 2",
+          "score": 0.107,
+          "text": "Employees with between six months and one year of service receive 2 days per month.",
+          "ocr": false
+        }
+      ]
+    },
+    {
+      "question": "When must business travel expenses be submitted?",
+      "expected_phrase": "within 30 days",
+      "expected_page": 3,
+      "passed": true,
+      "sources": [
+        {
+          "label": "sample_hr_policy.pdf [c41d693e], page 3",
+          "score": 0.339,
+          "text": "Business travel expenses must be submitted within 30 days with original receipts.",
+          "ocr": false
+        }
+      ]
+    },
+    {
+      "question": "What are standard working hours?",
+      "expected_phrase": "9:00 AM to 6:00 PM",
+      "expected_page": 1,
+      "passed": true,
+      "sources": [
+        {
+          "label": "sample_hr_policy.pdf [c41d693e], page 1",
+          "score": 0.458,
+          "text": "Standard working hours are 9:00 AM to 6:00 PM, Monday to Friday, with a one-hour lunch break.",
+          "ocr": false
+        },
+        {
+          "label": "sample_hr_policy.pdf [c41d693e], page 1",
+          "score": 0.458,
+          "text": "Working Hours.",
+          "ocr": false
+        },
+        {
+          "label": "sample_hr_policy.pdf [c41d693e], page 1",
+          "score": 0.458,
+          "text": "During Ramadan, working hours are reduced by two hours per day.",
+          "ocr": false
+        }
+      ]
+    },
+    {
+      "question": "What is the molecular weight of benzene?",
+      "expected_phrase": null,
+      "expected_page": null,
+      "passed": true,
+      "sources": []
+    }
+  ],
+  "scope": "Small synthetic HR policy smoke evaluation; not a general accuracy benchmark."
+}

@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.pytest_cache/
+*.pkl
+*.pickle
+.streamlit/secrets.toml
+.DS_Store
+private_documents/
+uploads/
+indexes/
